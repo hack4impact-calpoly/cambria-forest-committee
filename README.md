@@ -1,6 +1,4 @@
-# name of non-profit
-
-{One sentence description of the project}
+# Cambria Forest Committee
 
 ## Table of Contents
 
@@ -13,17 +11,25 @@
 
 ### Purpose
 
-{Short paragraph description of the non-profit mission and the purpose of this project. Who will this project help, why is it necessary. Impact of the project.}
+Cambria Forest Committee's mission is "to conserve the native Monterey Pine forested land in the Cambria area of San Luis Obispo County, California, for scientific, historic, educational, recreational, agricultural, scenic, or open-space opportunities."
 
 ### Team
 
-The {non-profit name} team consists of {#} Cal Poly students. Over the course of about 9 months, we worked as a team to deploy this web application. The team members are listed below:
+The Cambria Forest Committee team consists of 13 Cal Poly students. Over the course of about 20 weeks, we are working to deploy an overhauled web application for the committee. Our team members are listed below:
 
-- [First Last](https://www.linkedin.com/) - Project Manager
-- [First Last](https://www.linkedin.com/) - Designer
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Tech Lead
-- [First Last](https://www.linkedin.com/) - Software Developer
+- [Jason Michaeloff](https://www.linkedin.com/in/jason-michaeloff-everythingis42or2045/) - Project Manager
+- Alexa Min - Designer
+- \- Designer
+- \- Designer
+- [Suraj Soni](https://www.linkedin.com/in/surajdsoni/) - Tech Lead
+- [Jake Orchanian](https://www.linkedin.com/in/jake-orchanian/) - Tech Lead
+- [Jonathan Desjardins-Wiggins](https://www.linkedin.com/in/jonathan-desjardins-wiggins-433b803b7/) - Software Developer
+- [Lorinc Heutchy](https://www.linkedin.com/in/lorinc-heutchy/) - Software Developer
+- [Snehil Kakani](https://www.linkedin.com/in/snehilkakani/) - Software Developer
+- Matthew Li - Software Developer
+- [Sully Palaia](https://www.linkedin.com/in/sullypalaia/) - Software Developer
+- [Avi Sabadosh](https://www.linkedin.com/in/avi-sabadosh/) - Software Developer
+- [Devon Scott](https://www.linkedin.com/in/devon-scott-8a26223a7/) - Software Developer
 
 ## Getting Started And Contributing
 
